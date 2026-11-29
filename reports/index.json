@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261128-175122-iolg",
+      "title": "Allmighty Clapps",
+      "commanders": [
+        "Allmighty Clapps"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-11-29T00:51:22.000Z",
+      "dateEnd": "2026-11-29T01:31:57.739Z",
+      "dateLabel": "11/28/2026, 5:51:22 PM - 11/28/2026, 6:31:57 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261128-175122-iolg",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 43,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 31
+      }
+    },
+    {
       "id": "20261128-082613-2rf5",
       "title": "Carvista",
       "commanders": [
