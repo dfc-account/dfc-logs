@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-195546-23np",
+      "title": "Clapps Almighty",
+      "commanders": [
+        "Clapps Almighty"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-11-30T02:55:46.000Z",
+      "dateEnd": "2026-11-30T03:27:22.208Z",
+      "dateLabel": "11/29/2026, 7:55:46 PM - 11/29/2026, 8:27:22 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261129-195546-23np",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 28,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 25
+      }
+    },
+    {
       "id": "20261129-221441-105p",
       "title": "Asharom",
       "commanders": [
