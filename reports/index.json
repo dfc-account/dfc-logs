@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261129-221441-105p",
+      "title": "Asharom",
+      "commanders": [
+        "Asharom"
+      ],
+      "guild": {
+        "id": "FEE46056-0C69-ED11-8466-122223FBD123",
+        "name": null,
+        "tag": null
+      },
+      "dateStart": "2026-11-30T05:14:41.000Z",
+      "dateEnd": "2026-11-30T05:54:38.085Z",
+      "dateLabel": "11/29/2026, 10:14:41 PM - 11/29/2026, 10:54:38 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261129-221441-105p",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 32,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 9,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 31
+      }
+    },
+    {
       "id": "20261129-161412-p50u",
       "title": "Clapps Almighty",
       "commanders": [
