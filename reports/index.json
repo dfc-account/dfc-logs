@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261201-080725-bkj7",
+      "title": "Carvis Onachrono",
+      "commanders": [
+        "Carvis Onachrono"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-01T15:07:25.000Z",
+      "dateEnd": "2026-12-01T16:49:20.359Z",
+      "dateLabel": "12/1/2026, 8:07:25 AM - 12/1/2026, 9:49:20 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261201-080725-bkj7",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 12,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 9,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 15
+      }
+    },
+    {
       "id": "20261201-080725-ctzc",
       "title": "Carvis Onachrono",
       "commanders": [
