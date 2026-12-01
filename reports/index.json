@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261130-175126-jcxx",
+      "title": "Tevis De Maros",
+      "commanders": [
+        "Tevis De Maros"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-01T00:51:26.000Z",
+      "dateEnd": "2026-12-01T02:08:47.470Z",
+      "dateLabel": "11/30/2026, 5:51:26 PM - 11/30/2026, 7:08:47 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261130-175126-jcxx",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 41,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261129-145701-pgih",
       "title": "Clapps Almighty",
       "commanders": [
