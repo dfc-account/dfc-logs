@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261201-175811-rycg",
+      "title": "Battle Beast Pain",
+      "commanders": [
+        "Battle Beast Pain"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-02T00:58:11.000Z",
+      "dateEnd": "2026-12-02T01:51:30.175Z",
+      "dateLabel": "12/1/2026, 5:58:11 PM - 12/1/2026, 6:51:30 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261201-175811-rycg",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 49,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 26
+      }
+    },
+    {
       "id": "20261201-080725-bkj7",
       "title": "Carvis Onachrono",
       "commanders": [
