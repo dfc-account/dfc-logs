@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261202-120737-5zjm",
+      "title": "Clapps Almighty",
+      "commanders": [
+        "Clapps Almighty"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-02T19:07:37.000Z",
+      "dateEnd": "2026-12-02T20:05:22.237Z",
+      "dateLabel": "12/2/2026, 12:07:37 PM - 12/2/2026, 1:05:22 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261202-120737-5zjm",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 5
+      }
+    },
+    {
       "id": "20261201-175811-rycg",
       "title": "Battle Beast Pain",
       "commanders": [
