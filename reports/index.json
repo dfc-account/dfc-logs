@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261203-092233-c21p",
+      "title": "Carvista",
+      "commanders": [
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-03T16:22:33.000Z",
+      "dateEnd": "2026-12-03T17:06:29.236Z",
+      "dateLabel": "12/3/2026, 9:22:33 AM - 12/3/2026, 10:06:29 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261203-092233-c21p",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 9,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261202-174352-8da2",
       "title": "Clapps Almighty",
       "commanders": [
