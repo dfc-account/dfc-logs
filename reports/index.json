@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261205-105550-63cc",
+      "title": "Xöthic Foldwaves",
+      "commanders": [
+        "Xöthic Foldwaves"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-05T17:55:50.000Z",
+      "dateEnd": "2026-12-05T18:59:39.683Z",
+      "dateLabel": "12/5/2026, 10:55:50 AM - 12/5/2026, 11:59:39 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261205-105550-63cc",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 39,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 2,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 15
+      }
+    },
+    {
       "id": "20261205-073600-ru8p",
       "title": "Carvis Onachrono, Xöthic Foldwaves",
       "commanders": [
