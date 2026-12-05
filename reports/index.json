@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261204-191252-ejjp",
+      "title": "Battle Beast Pain",
+      "commanders": [
+        "Battle Beast Pain"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-05T02:12:52.000Z",
+      "dateEnd": "2026-12-05T03:05:12.363Z",
+      "dateLabel": "12/4/2026, 7:12:52 PM - 12/4/2026, 8:05:12 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261204-191252-ejjp",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 33,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261204-061322-a4hl",
       "title": "Carvista",
       "commanders": [
