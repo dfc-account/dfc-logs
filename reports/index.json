@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261206-063650-3b7w",
+      "title": "Carvis Onachrono",
+      "commanders": [
+        "Carvis Onachrono"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-06T13:36:50.000Z",
+      "dateEnd": "2026-12-06T14:45:25.708Z",
+      "dateLabel": "12/6/2026, 6:36:50 AM - 12/6/2026, 7:45:25 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261206-063650-3b7w",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 9,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 23,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261205-175232-4lwc",
       "title": "Sy Klaps",
       "commanders": [
