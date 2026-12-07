@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-081537-60oe",
+      "title": "Follow This Tag",
+      "commanders": [
+        "Follow This Tag"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-07T15:15:37.000Z",
+      "dateEnd": "2026-12-07T16:02:56.814Z",
+      "dateLabel": "12/7/2026, 8:15:37 AM - 12/7/2026, 9:02:56 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261207-081537-60oe",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 11,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 11
+      }
+    },
+    {
       "id": "20261207-081537-hcfp",
       "title": "Follow This Tag",
       "commanders": [
