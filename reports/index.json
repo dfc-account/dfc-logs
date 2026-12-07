@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261207-095615-lg5f",
+      "title": "Carvista",
+      "commanders": [
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-07T16:56:15.000Z",
+      "dateEnd": "2026-12-07T17:53:40.199Z",
+      "dateLabel": "12/7/2026, 9:56:15 AM - 12/7/2026, 10:53:40 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261207-095615-lg5f",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 20,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261207-081537-60oe",
       "title": "Follow This Tag",
       "commanders": [
