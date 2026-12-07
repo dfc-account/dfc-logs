@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-072528-pbh5",
+      "title": "Follow This Tag",
+      "commanders": [
+        "Follow This Tag"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-07T14:25:28.000Z",
+      "dateEnd": "2026-12-07T16:02:56.814Z",
+      "dateLabel": "12/7/2026, 7:25:28 AM - 12/7/2026, 9:02:56 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261207-072528-pbh5",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 23,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 26,
+        "avgEnemySize": 27
+      }
+    },
+    {
       "id": "20261206-181015-hyot",
       "title": "Clappy Murdercakes",
       "commanders": [
