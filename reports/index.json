@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261206-181015-hyot",
+      "title": "Clappy Murdercakes",
+      "commanders": [
+        "Clappy Murdercakes"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-07T01:10:15.000Z",
+      "dateEnd": "2026-12-07T03:03:45.860Z",
+      "dateLabel": "12/6/2026, 6:10:15 PM - 12/6/2026, 8:03:45 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261206-181015-hyot",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 29,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261206-063650-3b7w",
       "title": "Carvis Onachrono",
       "commanders": [
