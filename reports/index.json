@@ -5,9 +5,38 @@
   "glassSurfaces": true,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.2"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261208-131339-oqqd",
+      "title": "Follow This Tag",
+      "commanders": [
+        "Follow This Tag"
+      ],
+      "guild": {
+        "id": "55B75E98-8FD8-EE11-BA1F-12061042B485",
+        "name": "Cärrot Färm",
+        "tag": "Buni"
+      },
+      "dateStart": "2026-12-08T20:13:39.000Z",
+      "dateEnd": "2026-12-08T20:38:34.449Z",
+      "dateLabel": "12/8/2026, 1:13:39 PM - 12/8/2026, 1:38:34 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261208-131339-oqqd",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 7,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 15
+      }
+    },
     {
       "id": "20261207-175240-mkxz",
       "title": "Krystos Tagareth",
