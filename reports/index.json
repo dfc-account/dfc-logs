@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-175240-mkxz",
+      "title": "Krystos Tagareth",
+      "commanders": [
+        "Krystos Tagareth"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-08T00:52:40.000Z",
+      "dateEnd": "2026-12-08T02:00:31.714Z",
+      "dateLabel": "12/7/2026, 5:52:40 PM - 12/7/2026, 7:00:31 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261207-175240-mkxz",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 25,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 13
+      }
+    },
+    {
       "id": "20261207-095615-lg5f",
       "title": "Carvista",
       "commanders": [
