@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261208-175933-d8oh",
+      "title": "Battle Beast Pain, Clapps Almighty",
+      "commanders": [
+        "Battle Beast Pain",
+        "Clapps Almighty"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-09T00:59:33.000Z",
+      "dateEnd": "2026-12-09T02:44:25.551Z",
+      "dateLabel": "12/8/2026, 5:59:33 PM - 12/8/2026, 7:44:25 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261208-175933-d8oh",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 12,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 7,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261208-131339-oqqd",
       "title": "Follow This Tag",
       "commanders": [
