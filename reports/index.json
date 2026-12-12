@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261211-191157-hh8e",
+      "title": "Battle Beast Pain",
+      "commanders": [
+        "Battle Beast Pain"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-12T02:11:57.000Z",
+      "dateEnd": "2026-12-12T03:40:14.055Z",
+      "dateLabel": "12/11/2026, 7:11:57 PM - 12/11/2026, 8:40:14 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261211-191157-hh8e",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0.9375,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 15,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Edge of the Mists",
+            "value": 1,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 12
+      }
+    },
+    {
       "id": "20261210-181735-eyws",
       "title": "Battle Beast Pain",
       "commanders": [
