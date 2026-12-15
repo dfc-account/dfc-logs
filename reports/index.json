@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261214-180934-kojb",
+      "title": "Tevis De Maros",
+      "commanders": [
+        "Tevis De Maros"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-15T01:09:34.000Z",
+      "dateEnd": "2026-12-15T02:05:04.825Z",
+      "dateLabel": "12/14/2026, 6:09:34 PM - 12/14/2026, 7:05:04 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261214-180934-kojb",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 22,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 1,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 17
+      }
+    },
+    {
       "id": "20261213-175423-b1a7",
       "title": "Sy Klaps",
       "commanders": [
