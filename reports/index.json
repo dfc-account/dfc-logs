@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261216-083136-zyj2",
+      "title": "Carvista",
+      "commanders": [
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-16T15:31:36.000Z",
+      "dateEnd": "2026-12-16T16:48:50.468Z",
+      "dateLabel": "12/16/2026, 8:31:36 AM - 12/16/2026, 9:48:50 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261216-083136-zyj2",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0.13333333333333333,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 13,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 2,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 9
+      }
+    },
+    {
       "id": "20261215-180713-i4x6",
       "title": "Battle Beast Pain, Micro Pain",
       "commanders": [
