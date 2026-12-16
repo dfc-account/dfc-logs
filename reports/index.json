@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261215-180713-i4x6",
+      "title": "Battle Beast Pain, Micro Pain",
+      "commanders": [
+        "Battle Beast Pain",
+        "Micro Pain"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-16T01:07:13.000Z",
+      "dateEnd": "2026-12-16T01:58:16.574Z",
+      "dateLabel": "12/15/2026, 6:07:13 PM - 12/15/2026, 6:58:16 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261215-180713-i4x6",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 44,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261214-180934-kojb",
       "title": "Tevis De Maros",
       "commanders": [
