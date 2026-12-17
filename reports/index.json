@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261216-173941-1uav",
+      "title": "Klapping Rituals",
+      "commanders": [
+        "Klapping Rituals"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-17T00:39:41.000Z",
+      "dateEnd": "2026-12-17T01:49:39.681Z",
+      "dateLabel": "12/16/2026, 5:39:41 PM - 12/16/2026, 6:49:39 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261216-173941-1uav",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 27,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 14,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261216-083136-zyj2",
       "title": "Carvista",
       "commanders": [
