@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261218-081350-cc0p",
+      "title": "Carvista, Kode D",
+      "commanders": [
+        "Carvista",
+        "Kode D"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-18T15:13:50.000Z",
+      "dateEnd": "2026-12-18T16:35:50.207Z",
+      "dateLabel": "12/18/2026, 8:13:50 AM - 12/18/2026, 9:35:50 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261218-081350-cc0p",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0.1,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 3,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 6
+      }
+    },
+    {
       "id": "20261217-213302-vxs1",
       "title": "Harlequin River",
       "commanders": [
