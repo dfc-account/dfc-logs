@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261217-181118-rozw",
+      "title": "Battle Beast Pain",
+      "commanders": [
+        "Battle Beast Pain"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-18T01:11:18.000Z",
+      "dateEnd": "2026-12-18T01:48:01.209Z",
+      "dateLabel": "12/17/2026, 6:11:18 PM - 12/17/2026, 6:48:01 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261217-181118-rozw",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 50,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261216-173941-1uav",
       "title": "Klapping Rituals",
       "commanders": [
