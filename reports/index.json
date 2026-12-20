@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261220-005603-y3l8",
+      "title": "H O L L O W S",
+      "commanders": [
+        "H O L L O W S"
+      ],
+      "guild": {
+        "id": "AE8CDF7B-9579-E911-81A8-E944283D67C1",
+        "name": "Secret Castle",
+        "tag": "HOME"
+      },
+      "dateStart": "2026-12-20T07:56:03.000Z",
+      "dateEnd": "2026-12-20T08:05:21.690Z",
+      "dateLabel": "12/20/2026, 12:56:03 AM - 12/20/2026, 1:05:21 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261220-005603-y3l8",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 22,
+        "avgEnemySize": 19
+      }
+    },
+    {
       "id": "20261219-224229-gj18",
       "title": "H O L L O W S, Harlequin River",
       "commanders": [
