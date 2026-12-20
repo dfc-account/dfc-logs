@@ -9,6 +9,51 @@
   },
   "entries": [
     {
+      "id": "20261219-224229-gj18",
+      "title": "H O L L O W S, Harlequin River",
+      "commanders": [
+        "H O L L O W S",
+        "Harlequin River"
+      ],
+      "guild": {
+        "id": "AE8CDF7B-9579-E911-81A8-E944283D67C1",
+        "name": "Secret Castle",
+        "tag": "HOME"
+      },
+      "dateStart": "2026-12-20T05:42:29.000Z",
+      "dateEnd": "2026-12-20T07:13:53.223Z",
+      "dateLabel": "12/19/2026, 10:42:29 PM - 12/20/2026, 12:13:53 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261219-224229-gj18",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0.7894736842105263,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 8,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 2,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 24
+      }
+    },
+    {
       "id": "20261219-172242-t9kh",
       "title": "Cmdr Valkyrie",
       "commanders": [
