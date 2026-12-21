@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261220-174209-drk0",
+      "title": "Clapps Almighty",
+      "commanders": [
+        "Clapps Almighty"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-21T00:42:09.000Z",
+      "dateEnd": "2026-12-21T01:23:08.070Z",
+      "dateLabel": "12/20/2026, 5:42:09 PM - 12/20/2026, 6:23:08 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261220-174209-drk0",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 30,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 23,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 8,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 30
+      }
+    },
+    {
       "id": "20261220-005603-y3l8",
       "title": "H O L L O W S",
       "commanders": [
