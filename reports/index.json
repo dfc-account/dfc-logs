@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261222-000558-9tm0",
+      "title": "H O L L O W S",
+      "commanders": [
+        "H O L L O W S"
+      ],
+      "guild": {
+        "id": "AE8CDF7B-9579-E911-81A8-E944283D67C1",
+        "name": "Secret Castle",
+        "tag": "HOME"
+      },
+      "dateStart": "2026-12-22T07:05:58.000Z",
+      "dateEnd": "2026-12-22T08:13:18.224Z",
+      "dateLabel": "12/22/2026, 12:05:58 AM - 12/22/2026, 1:13:18 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261222-000558-9tm0",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0.8333333333333334,
+        "mapSlices": [
+          {
+            "name": "Green Borderlands",
+            "value": 8,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 2,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 2,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 15,
+        "avgEnemySize": 5
+      }
+    },
+    {
       "id": "20261220-174209-drk0",
       "title": "Clapps Almighty",
       "commanders": [
