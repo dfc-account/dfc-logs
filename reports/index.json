@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261222-175434-xwhb",
+      "title": "Battle Beast Pain",
+      "commanders": [
+        "Battle Beast Pain"
+      ],
+      "guild": {
+        "id": "0E323939-2F0A-4E23-A3CB-28A60B23E223",
+        "name": "Dragon Fight Club",
+        "tag": "dfc"
+      },
+      "dateStart": "2026-12-23T00:54:34.000Z",
+      "dateEnd": "2026-12-23T01:35:52.884Z",
+      "dateLabel": "12/22/2026, 5:54:34 PM - 12/22/2026, 6:35:52 PM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261222-175434-xwhb",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 50,
+            "color": "#3b82f6"
+          }
+        ],
+        "avgSquadSize": 12,
+        "avgEnemySize": 32
+      }
+    },
+    {
       "id": "20261222-070325-bmwc",
       "title": "Follow This Tag",
       "commanders": [
