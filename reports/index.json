@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261224-022530-56o1",
+      "title": "Carvista",
+      "commanders": [
+        "Carvista"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-24T09:25:30.000Z",
+      "dateEnd": "2026-12-24T10:11:33.035Z",
+      "dateLabel": "12/24/2026, 2:25:30 AM - 12/24/2026, 3:11:33 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261224-022530-56o1",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0.2826086956521739,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 66,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 16,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 9
+      }
+    },
+    {
       "id": "20261224-022530-o2mq",
       "title": "Carvista",
       "commanders": [
