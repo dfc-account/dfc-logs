@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261227-025137-47gm",
+      "title": "Carvis Ona Enge, Carvis Onachrono",
+      "commanders": [
+        "Carvis Ona Enge",
+        "Carvis Onachrono"
+      ],
+      "guild": {
+        "id": "3E2A4070-C6B4-F011-81AB-F50023EE1BF3",
+        "name": "Seriously Not Serious",
+        "tag": "SnS"
+      },
+      "dateStart": "2026-12-27T09:51:37.000Z",
+      "dateEnd": "2026-12-27T10:26:27.158Z",
+      "dateLabel": "12/27/2026, 2:51:37 AM - 12/27/2026, 3:26:27 AM",
+      "url": "https://dfc-account.github.io/dfc-logs/?report=20261227-025137-47gm",
+      "publishedBy": "dfc-account",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 32,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 16,
+        "avgEnemySize": 7
+      }
+    },
+    {
       "id": "20261225-191428-rtw0",
       "title": "Clapps Almighty, Cmdr Valkyrie",
       "commanders": [
